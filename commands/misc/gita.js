@@ -7,7 +7,7 @@ module.exports = {
     category: 'misc',
     description: 'Shows you a random verse from Bhagvad Gita',
     run: async (client, message, args) => {
-        fetch(`https://bhagavadgitaapi.in/slok/${gitaslokid()}`).then(async (response) => {
+        fetch(`https://vedicscriptures.github.io/bhagavad-gita/${gitaslokid()}`).then(async (response) => {
             let data = await response.json()
             let desc = `**${data.slok}**\n\n${data.transliteration}\n\n${data.tej.ht}\n\n${data.gambir.et}`
             let embed = new Embed()
